@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile - Sistem Komputer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset dan base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #4C585B;
+      background: linear-gradient(to bottom, #F4EDD3, #A5BFCC);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header dan Navigasi */
+    header {
+      background-color: #F9F3EF;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4C585B;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    nav a:hover {
+      background-color: #A5BFCC;
+      color: #F9F3EF;
+      transform: scale(1.05);
+    }
+
+    /* Main Content */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .profile-container {
+      background-color: #F9F3EF;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .profile-image {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 5px solid #A5BFCC;
+    }
+
+    .profile-name {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #4C585B;
+      margin-bottom: 1rem;
+    }
+
+    .profile-description {
+      font-size: 1.1rem;
+      color: #7E99A3;
+      line-height: 1.8;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #F9F3EF;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #7E99A3;
+      border-top: 1px solid #A5BFCC;
+    }
+
+    /* Responsivitas */
+    @media (max-width: 768px) {
+      .profile-name {
+        font-size: 1.5rem;
+      }
+
+      .profile-description {
+        font-size: 1rem;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="profile.html">👤 Profile</a></li>
+        <li><a href="absensi.html">🧾 Absensi</a></li>
+        <li><a href="tujuan.html">🎯 Tujuan Pembelajaran</a></li>
+        <li><a href="materi.html">📘 Materi</a></li>
+        <li><a href="tugas.html">🧩 Tugas</a></li>
+        <li><a href="game.html">🎮 Game</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <div class="profile-container">
+      <img src="Thomas pantur.jpg" alt="Profile Picture of Thomas Pantur" class="profile-image" />
+      <h1 class="profile-name">Thomas Pantur</h1>
+      <p class="profile-description">
+        Halo! Saya Thomas Pantur, pencipta media pembelajaran interaktif ini tentang Sistem Komputer. 
+        Saya adalah mahasiswa Program Studi Pendidikan Informatika di Fakultas FKIP, Universitas Citra Bangsa. 
+        Saya berkomitmen untuk menyediakan konten edukasi yang menarik dan mudah dipahami tentang Perangkat Keras dan Perangkat Lunak. 
+        Mari bersama-sama menjelajahi dunia teknologi informasi!
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 | Media Pembelajaran TIK - Sistem Komputer by Thomas Pantur</p>
+  </footer>
+</body>
+</html>
